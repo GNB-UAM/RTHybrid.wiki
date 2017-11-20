@@ -1,15 +1,29 @@
 # RTBiomanager Installation Guide
 
 Needed elements:
-* Real-time operating system (Linux patched with Xenomai or Preempt-RT)
+* Linux operating system (Ubuntu or Debian recommended)
+* Real-time operating system patch for Linux (Xenomai or Preempt-RT)
 * DAQ boards drivers (Comedi)
 
 Optional elements:
 * Graphical User Interface (Qt5)
 
+
 ## Real-time operating system
 ### Xenomai
-Xenomai is a dual-kernel real-time solution for Linux. The latest version is Xenomai 3, but our software is designed for **Xenomai 2**. Detailed instructions for its installation can be found on their [website](https://xenomai.org/installing-xenomai-2-x/), but we recommend using [RTXI live image with an already patched Ubuntu 14.04](http://rtxi.org/install/).
+Xenomai is a dual-kernel real-time solution for Linux and offers extremely low latency values. The latest version is Xenomai 3, but our software is designed for **Xenomai 2**. Detailed instructions for its installation can be found on their [website](https://xenomai.org/installing-xenomai-2-x/), but we recommend using [RTXI live image with an already patched Ubuntu 14.04](http://rtxi.org/install/).
 
 ### Preempt-RT
+Preempt-RT is the Linux Foundation official single-kernel real-time solution. We recommend installing the latest Debian version (currently 9) and then patching it with Preempt-RT.
+
+Follow this steps to install and configure Debian:  
+* Download Debian from www.debian.org
+* Install Debian: 
+    * Graphical installer is available, but technical help may be necessary if you want to conserve a previous operating system
+    * Choose whatever desktop environment. For low-end machines lightweight options are recommended. If you choose Xfce it can be configured following this instructions: www.github.com/manurs/xfce_config/tree/master/config_files/debian_basic
+* Configure sudo command: www.github.com/manurs/guides.md/blob/master/sudo.md
+
+Once Debian is installed, an already patched image can be downloaded from its repositories:
+* For 64 bits systems: `sudo apt install linux-image-rt-amd64`
+* For 32 bits systems:  `sudo apt install linux-image-rt-686-pae`
 
