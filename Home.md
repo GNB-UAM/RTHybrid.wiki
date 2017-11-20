@@ -27,3 +27,19 @@ Once Debian is installed, an already patched image can be downloaded from its re
 * For 64 bits systems: `sudo apt install linux-image-rt-amd64`
 * For 32 bits systems:  `sudo apt install linux-image-rt-686-pae`
 
+## DAQ boards drivers
+### Analogy (for Xenomai)
+Xenomai includes its own drivers for National Instruments devices, and some others. More information can be found [here](https://xenomai.org/analogy-general-presentation/).
+
+### Comedi
+The [Comedi](http://www.comedi.org/) project develops open-source drivers, tools, and libraries for data acquisition.
+
+```    
+$ sudo apt install git build-essential dkms automake linux-headers-rt-amd64
+$ git clone hhtps://github.com/Linux-Comedi/comedi.git
+$ ./comedi/autogen.sh 
+$ sudo dkms add ./comedi
+$ sudo dkms install comedi/0.7.76.1+20170502git-1.nodist
+$ sudo depmod -a
+$ sudo apt install libcomedi0 libcomedi-dev
+```
