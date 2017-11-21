@@ -4,10 +4,8 @@ Needed elements:
 * Linux operating system (Ubuntu or Debian recommended)
 * Real-time operating system patch for Linux (Xenomai or Preempt-RT)
 * DAQ boards drivers (Comedi)
-* XML library for C (libxml2)
-
-Optional elements:
 * Graphical User Interface (Qt5)
+* XML library for C (libxml2)
 
 
 ## Real-time operating system
@@ -15,7 +13,7 @@ Optional elements:
 Xenomai is a dual-kernel real-time solution for Linux and offers extremely low latency values. The latest version is Xenomai 3, but our software is designed for **Xenomai 2**. Detailed instructions for its installation can be found on their [website](https://xenomai.org/installing-xenomai-2-x/), but we recommend using [RTXI live image with an already patched Ubuntu 14.04](http://rtxi.org/install/).
 
 ### Preempt-RT
-Preempt-RT is the Linux Foundation official single-kernel real-time solution. We recommend installing the latest Debian version (currently 9) and then patching it with Preempt-RT.
+Preempt-RT is the Linux Foundation official single-kernel real-time solution. We recommend installing the latest Debian version (currently the 9th one, Stretch) and then patching it with Preempt-RT.
 
 Follow this steps to install and configure Debian:  
 * Download Debian from www.debian.org
@@ -45,14 +43,15 @@ $ sudo apt install libcomedi0 libcomedi-dev
 ```
 
 ## Additional software
+### Qt5
+RTBiomanager graphical user interface has been designed using the open-source framework [Qt5](https://www.qt.io/). To download it from command-line just enter:
+```
+sudo apt install qt5-default
+```
+
 ### libxml2
 [Libxml2](http://xmlsoft.org/) is a free XML C parser and toolkit used by RTBiomanager to read and write data from this kind of files. It can be easily installed from command-line typing:
 ```
 sudo apt install libxml2
 ```
 
-### Qt5
-RTBiomanager graphical user interface has been designed using the open-source framework **Qt5**. To download it from command-line just enter:
-```
-sudo apt install qt5-default
-```
