@@ -4,6 +4,7 @@ Needed elements:
 * Linux operating system (Ubuntu or Debian recommended)
 * Real-time operating system patch for Linux (Xenomai or Preempt-RT)
 * DAQ boards drivers (Comedi)
+* XML library for C (libxml2)
 
 Optional elements:
 * Graphical User Interface (Qt5)
@@ -29,17 +30,29 @@ Once Debian is installed, an already patched image can be downloaded from its re
 
 ## DAQ boards drivers
 ### Analogy (for Xenomai)
-Xenomai includes its own drivers for National Instruments devices, and some others. More information can be found [here](https://xenomai.org/analogy-general-presentation/).
+Xenomai includes its own drivers for DAQ devices. More information can be found [here](https://xenomai.org/analogy-general-presentation/).
 
 ### Comedi
-The [Comedi](http://www.comedi.org/) project develops open-source drivers, tools, and libraries for data acquisition.
-
+The [Comedi](http://www.comedi.org/) project develops open-source drivers, tools, and libraries for data acquisition.Installation instructions can be found in the official [Github page](https://github.com/Linux-Comedi/comedi/blob/master/INSTALL), or the following instructions can be used (for 64 bits):
 ```    
 $ sudo apt install git build-essential dkms automake linux-headers-rt-amd64
-$ git clone hhtps://github.com/Linux-Comedi/comedi.git
+$ git clone https://github.com/Linux-Comedi/comedi.git
 $ ./comedi/autogen.sh 
 $ sudo dkms add ./comedi
 $ sudo dkms install comedi/0.7.76.1+20170502git-1.nodist
 $ sudo depmod -a
 $ sudo apt install libcomedi0 libcomedi-dev
+```
+
+## Additional software
+### libxml2
+[Libxml2](http://xmlsoft.org/) is a free XML C parser and toolkit used by RTBiomanager to read and write data from this kind of files. It can be easily installed from command-line typing:
+```
+sudo apt install libxml2
+```
+
+### Qt5
+RTBiomanager graphical user interface has been designed using the open-source framework **Qt5**. To download it from command-line just enter:
+```
+sudo apt install qt5-default
 ```
