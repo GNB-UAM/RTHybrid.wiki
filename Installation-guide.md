@@ -18,7 +18,7 @@ Preempt-RT is the Linux Foundation official single-kernel real-time solution. We
 Follow this steps to install and configure Debian:  
 * Download Debian from www.debian.org
 * Install Debian: 
-    * Graphical installer is available, but technical help may be necessary if you want to conserve a previous operating system
+    * Graphical installer is available, but technical help may be necessary if you want to keep a previous operating system
     * Choose whatever desktop environment. For low-end machines lightweight options are recommended. If you choose Xfce it can be configured following this instructions: www.github.com/manurs/xfce_config/tree/master/config_files/debian_basic
 * Configure sudo command: www.github.com/manurs/guides.md/blob/master/sudo.md
 
