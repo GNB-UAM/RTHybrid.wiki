@@ -13,8 +13,11 @@ Needed elements:
 Xenomai is a dual-kernel real-time solution for Linux and offers extremely low latency values. The latest version is Xenomai 3, but our software is designed for **Xenomai 2**. Detailed instructions for its installation can be found on their [website](https://xenomai.org/installing-xenomai-2-x/), but we recommend using [RTXI live image with an already patched Ubuntu 14.04](http://rtxi.org/install/).
 
 To add the libraries paths to LDCONFIG:
+
+```  
 $ sudo gedit /etc/ld.so.conf.d/xenomai.conf
 $ Write in the file /usr/xenomai/lib and save it
+```  
 
 ### Preempt-RT
 Preempt-RT is the Linux Foundation official single-kernel real-time solution. We recommend installing the latest Debian version (currently the 9th one, Stretch) and then patching it with Preempt-RT.
