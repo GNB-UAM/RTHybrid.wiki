@@ -16,7 +16,7 @@ To add the libraries paths to LDCONFIG:
 
 ```  
 $ sudo gedit /etc/ld.so.conf.d/xenomai.conf
-Write in the file _/usr/xenomai/lib_ and save it
+Write in the file /usr/xenomai/lib and save it
 $ sudo ldconfig
 ```  
 
