@@ -1,4 +1,4 @@
-# RTBiomanager Installation Guide
+# RTHybrid Installation Guide
 
 Needed elements:
 * Linux operating system (Ubuntu or Debian recommended)
