@@ -1,1 +1,1 @@
-Welcome to the RTBiomanager wiki!
+Welcome to the RTHybrid wiki!
