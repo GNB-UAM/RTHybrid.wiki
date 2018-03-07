@@ -54,14 +54,14 @@ $ sudo apt install libcomedi0 libcomedi-dev
 
 ## Additional software
 ### Qt5
-RTBiomanager graphical user interface has been designed using the open-source framework [Qt5](https://www.qt.io/). To download it from command-line just enter:
+RTHybrid graphical user interface has been designed using the open-source framework [Qt5](https://www.qt.io/). To download it from command-line just enter:
 ```
 sudo apt install qt5-default
 sudo apt install qtmultimedia5-dev
 ```
 
 ### libxml2
-[Libxml2](http://xmlsoft.org/) is a free XML C parser and toolkit used by RTBiomanager to read and write data from this kind of files. It can be easily installed from command-line typing:
+[Libxml2](http://xmlsoft.org/) is a free XML C parser and toolkit used by RTHybrid to read and write data from this kind of files. It can be easily installed from command-line typing:
 ```
 sudo apt install libxml2
 ```
