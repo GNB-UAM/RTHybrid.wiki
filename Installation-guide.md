@@ -10,13 +10,15 @@ Needed elements:
 
 ## Real-time operating system
 ### Xenomai
-Xenomai is a dual-kernel real-time solution for Linux and offers extremely low latency values. The latest version is Xenomai 3, but our software is designed for **Xenomai 2**. Detailed instructions for its installation can be found on their [website](https://xenomai.org/installing-xenomai-2-x/), but we recommend using [RTXI live image with an already patched Ubuntu 14.04](http://rtxi.org/install/).
+Xenomai is a dual-kernel real-time solution for Linux and offers extremely low latency values. RTHybrid works both on **Xenomai 2** and **Xenomai 3**. Detailed instructions for its installation can be found on their [website](https://xenomai.org/installing-xenomai-3-x/), but we recommend using [RTXI live image with an already patched Ubuntu 16.04](http://rtxi.org/install/).
 
-To add the libraries paths to LDCONFIG:
+After Xenomai is installed, it is necessary to add the libraries paths to LDCONFIG following these steps:
 
 ```  
 $ sudo gedit /etc/ld.so.conf.d/xenomai.conf
+
 Write in the file /usr/xenomai/lib and save it
+
 $ sudo ldconfig
 ```  
 
