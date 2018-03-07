@@ -16,9 +16,9 @@ After Xenomai is installed, it is necessary to add the libraries paths to LDCONF
 
 ```  
 $ sudo gedit /etc/ld.so.conf.d/xenomai.conf
-
+```  
 Write in the file /usr/xenomai/lib and save it
-
+```  
 $ sudo ldconfig
 ```  
 
