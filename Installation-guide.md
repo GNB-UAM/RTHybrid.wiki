@@ -45,7 +45,9 @@ The [Comedi](http://www.comedi.org/) project develops open-source drivers, tools
 ```    
 $ sudo apt install git build-essential dkms automake linux-headers-rt-amd64
 $ git clone https://github.com/Linux-Comedi/comedi.git
-$ ./comedi/autogen.sh 
+$ cd comedi/
+$ ./autogen.sh
+$ cd ..
 $ sudo dkms add ./comedi
 $ sudo dkms install comedi/0.7.76.1+20170502git-1.nodist
 $ sudo depmod -a
